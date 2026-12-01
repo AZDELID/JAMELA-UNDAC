@@ -18,6 +18,8 @@ from typing import Optional
 
 OLLAMA_URL = os.environ.get("OLLAMA_URL", "http://ollama:11434")
 MODELO_ID = os.environ.get("OLLAMA_MODELO", "qwen3.5:4b")
+# Ollama cuenta todos los núcleos del servidor aunque Docker le dé menos: en un servidor compartido se fija aquí (0 = que decida él)
+HILOS = int(os.environ.get("OLLAMA_HILOS") or 0)
 
 # Contexto institucional que se inyecta en cada llamada
 CONTEXTO_UNDAC = """
@@ -58,6 +60,8 @@ def _ollama_chat(mensajes: list, max_tokens: int, temperatura: float,
         "options": {"num_predict": max_tokens, "temperature": temperatura,
                     "num_ctx": 8192},
     }
+    if HILOS:
+        cuerpo["options"]["num_thread"] = HILOS
     if formato_json:
         cuerpo["format"] = "json"
     req = urllib.request.Request(
