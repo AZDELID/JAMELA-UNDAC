@@ -139,7 +139,7 @@ const EQUIPO = [
   "Segunda carrera: la proyección social es obligatoria en el programa que estás llevando.",
 ];
 
-// Consejos de SOFIA (no salen de la convocatoria)
+// Consejos de JAMELA (no salen de la convocatoria)
 const CONSEJOS = [
   "Arma la brigada y consigue la carta del beneficiario antes de abril: del 20 al 30 de abril no da tiempo para empezar de cero.",
   "Sube las evidencias el mismo día de cada actividad: el plazo es de solo 2 días.",
@@ -248,7 +248,7 @@ export function ProyeccionSocial() {
             <Lista items={EQUIPO} />
           </Tarjeta>
 
-          <Tarjeta titulo="Consejos para que no se complique" nota="De SOFIA, no de la convocatoria." icono={Lightbulb} tono="rosa" className="md:col-span-2 lg:col-span-3">
+          <Tarjeta titulo="Consejos para que no se complique" nota="De JAMELA, no de la convocatoria." icono={Lightbulb} tono="rosa" className="md:col-span-2 lg:col-span-3">
             <Lista items={CONSEJOS} />
           </Tarjeta>
         </div>

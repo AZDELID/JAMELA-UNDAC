@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""API de SOFIA (Sistema de Orientación y Formularios con IA): IA local para el FUT, chat y autollenado por código."""
+"""API de JAMELA (Joven Asesora de Matrícula, Estudios y Lineamientos Académicos): IA local para el FUT, chat y autollenado por código."""
 
 import json
 import re
@@ -17,7 +17,7 @@ from core.catalogo import CATALOGO
 
 CURSOS = json.loads((Path(__file__).parent / "data" / "cursos.json").read_text(encoding="utf-8"))
 
-app = FastAPI(title="SOFIA · UNDAC")
+app = FastAPI(title="JAMELA · UNDAC")
 
 
 def ia_o_503(funcion, *args, **kwargs):

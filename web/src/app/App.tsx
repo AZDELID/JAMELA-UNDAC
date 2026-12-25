@@ -105,7 +105,7 @@ export default function App() {
             <button className="flex items-center gap-3" onClick={() => navigateTo("home")}>
               <ImageWithFallback src={sistemasLogo} alt="Logo Ingeniería de Sistemas" className="w-10 h-10 rounded-xl object-contain" />
               <span className="text-slate-900 text-lg font-semibold tracking-wide">
-                SOFIA
+                JAMELA
               </span>
             </button>
 
@@ -156,17 +156,17 @@ export default function App() {
         </div>
       </main>
 
-      {/* SOFIA a un clic desde cualquier página */}
+      {/* JAMELA a un clic desde cualquier página */}
       {currentPage !== "chat" && (
         <button
           onClick={() => navigateTo("chat")}
           className="brillo print:hidden fixed bottom-5 right-5 z-40 flex items-center gap-2 rounded-full bg-gradient-to-r from-[#4A6DFF] to-[#7A5BFF] px-4 py-3 text-sm font-medium text-white shadow-lg shadow-[#4A6DFF]/30 hover:shadow-xl hover:-translate-y-0.5 transition-all"
-          aria-label="Pregúntale a SOFIA"
+          aria-label="Pregúntale a JAMELA"
         >
           {/* Punto que "late" para invitar a escribir */}
           <span className="absolute top-2 left-3 w-2 h-2 rounded-full bg-emerald-400 animate-ping" aria-hidden="true" />
           <MessageCircle size={20} />
-          <span className="hidden sm:inline">Pregúntale a SOFIA</span>
+          <span className="hidden sm:inline">Pregúntale a JAMELA</span>
         </button>
       )}
 

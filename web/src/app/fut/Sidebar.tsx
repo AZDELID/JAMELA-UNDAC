@@ -54,7 +54,7 @@ export default function Sidebar({ activo, onNav }: PropsNav) {
 
       <div className="px-4 py-3">
         <div className="h-px bg-sb-border mb-2" />
-        <div className="text-sb-text text-[10px]">SOFIA — UNDAC 2026</div>
+        <div className="text-sb-text text-[10px]">JAMELA — UNDAC 2026</div>
       </div>
     </aside>
   );

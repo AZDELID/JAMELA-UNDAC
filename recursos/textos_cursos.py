@@ -51,7 +51,7 @@ _SIG_GERENCIAL = ("Sistemas que apoyan las decisiones de los gerentes: tipos de 
 _TOPICOS = ("Temas actuales de la carrera que elige el docente: nuevas tecnologías y tendencias.",
             "Aprovecha para explorar un área nueva: puede marcar tu especialización.")
 _PRACTICAS = ("Trabajo en una empresa o institución aplicando lo aprendido, bajo la guía de un docente asesor.",
-              "Busca la empresa con tiempo y revisa la ruta de prácticas en SOFIA: plazos, anexos y el FUT que toca.")
+              "Busca la empresa con tiempo y revisa la ruta de prácticas en JAMELA: plazos, anexos y el FUT que toca.")
 _NUBE = ("Máquinas virtuales, contenedores y servicios en la nube (IaaS, PaaS, SaaS) en AWS, Azure o Google Cloud.",
          "Usa las cuentas gratuitas para estudiantes (AWS Educate, Azure for Students) y despliega algo tuyo.")
 _TESIS_1 = ("Elaboración del proyecto de investigación: problema, objetivos, marco teórico y metodología.",
@@ -204,7 +204,7 @@ TEXTOS = {
     "Taller de Educación Física": _ED_FISICA,
     "Ecología y Desarrollo Sostenible": _ECOLOGIA,
     "Fundamentos de Ingeniería de Sistemas y Computación": ("Qué hace un ingeniero de sistemas: áreas de la carrera, historia de la computación, hardware, software y redes.",
-                                                            "Explora todas las áreas con curiosidad: aquí empiezas a ver cuál te gusta (el Elector de área de SOFIA ayuda)."),
+                                                            "Explora todas las áreas con curiosidad: aquí empiezas a ver cuál te gusta (el Elector de área de JAMELA ayuda)."),
     "Matemática II": ("Matrices, determinantes, sistemas de ecuaciones, vectores y geometría analítica.",
                       "Practica las operaciones con matrices a mano: reaparecen en gráficos por computadora e IA."),
     "Realidad Regional y Nacional": _REALIDAD,
@@ -264,7 +264,7 @@ TEXTOS = {
                           "Relaciónalo con casos reales (fugas de datos, uso de la IA): los debates bien argumentados suben la nota."),
     "Prácticas Preprofesionales": _PRACTICAS,
     "Inteligencia Artificial II": ("IA avanzada: redes neuronales, aprendizaje profundo, visión por computadora y procesamiento de lenguaje natural.",
-                                   "Entrena un modelo propio y publícalo; SOFIA misma usa un modelo de lenguaje local."),
+                                   "Entrena un modelo propio y publícalo; JAMELA misma usa un modelo de lenguaje local."),
     "Tópicos de Ingeniería de Sistemas y Computación": _TOPICOS,
 }
 

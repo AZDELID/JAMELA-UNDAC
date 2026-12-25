@@ -75,7 +75,7 @@ function cadena(inicio: string, vecinos: Map<string, string[]>): Set<string> {
 }
 
 // Actividades extracurriculares (no son cursos); valen para las dos mallas y van al pie de su semestre
-// `pagina`: la tarjeta lleva a su sección de SOFIA
+// `pagina`: la tarjeta lleva a su sección de JAMELA
 const ACTIVIDADES: { semestre: number; nombre: string; tipo: string; detalle: string; pagina?: "practicas" | "proyeccion" | "movilidad" }[] = [
   { semestre: 5, nombre: "Movilidad estudiantil", tipo: "Opcional", detalle: "Un ciclo en otra universidad del Perú (RPU) o del extranjero; pide tercio superior.", pagina: "movilidad" },
   { semestre: 7, nombre: "Proyección Social", tipo: "Obligatoria", detalle: "Desde el VII semestre: 180 horas en brigada con la comunidad.", pagina: "proyeccion" },

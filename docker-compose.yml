@@ -1,9 +1,9 @@
-# SOFIA (Sistema de Orientación y Formularios con IA): docker compose up -d --build  →  http://<ip-del-servidor>:8080
+# JAMELA (Joven Asesora de Matrícula, Estudios y Lineamientos Académicos): docker compose up -d --build  →  http://<ip-del-servidor>:8080
 services:
   web:
     build: ./web
     # nombre fijo: el paquete sin internet (despliegue/) carga las imágenes con este nombre
-    image: sofia-web:latest
+    image: jamela-web:latest
     ports:
       - "8080:80"
     depends_on: [api]
@@ -13,7 +13,7 @@ services:
     build:
       context: .
       dockerfile: api/Dockerfile
-    image: sofia-api:latest
+    image: jamela-api:latest
     environment:
       # URL de la API institucional (lleva tokens): solo vive en .env
       UNDAC_API_BASE_URL: ${UNDAC_API_BASE_URL:-}

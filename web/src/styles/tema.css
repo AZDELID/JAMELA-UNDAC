@@ -1,4 +1,4 @@
-/* Tema de SOFIA: letras, modo claro/oscuro y movimiento. */
+/* Tema de JAMELA: letras, modo claro/oscuro y movimiento. */
 
 /* ---------- Letras ----------
    Plus Jakarta Sans para leer (redonda y clara), Rush Driver para los títulos de página,
@@ -305,7 +305,7 @@ h1 {
   to { transform: translateX(calc(-50% - 0.5rem)); }
 }
 
-/* El dinosaurio de Chrome salta mientras SOFIA no responde */
+/* El dinosaurio de Chrome salta mientras JAMELA no responde */
 .dino-salta {
   animation: dino 1.2s ease-in-out infinite;
 }

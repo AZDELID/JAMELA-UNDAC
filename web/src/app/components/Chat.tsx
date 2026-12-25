@@ -13,7 +13,7 @@ const SUGERENCIAS = [
 
 export function Chat() {
   const [mensajes, setMensajes] = useState<Mensaje[]>([
-    { rol: "assistant", texto: "Hola, soy SOFIA, el Sistema de Orientación y Formularios con IA de la UNDAC. Pregúntame por cursos, prerrequisitos o trámites con FUT." },
+    { rol: "assistant", texto: "Hola, soy JAMELA, la Joven Asesora de Matrícula, Estudios y Lineamientos Académicos de la UNDAC. Pregúntame por cursos, prerrequisitos o trámites con FUT." },
   ]);
   const [texto, setTexto] = useState("");
   const [cargando, setCargando] = useState(false);
@@ -41,7 +41,7 @@ export function Chat() {
 
   return (
     <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 pb-12">
-      <h1 className="text-4xl text-slate-900 mb-2">Pregúntale a SOFIA</h1>
+      <h1 className="text-4xl text-slate-900 mb-2">Pregúntale a JAMELA</h1>
       <p className="text-slate-600 mb-6">Responde con el plan de estudios y el catálogo de trámites del sistema. Corre en el servidor local, sin internet.</p>
       <div className={caja + " h-[55vh] overflow-y-auto space-y-4"}>
         {mensajes.map((m, i) => m.caido ? (
@@ -50,7 +50,7 @@ export function Chat() {
               <img src="/img/logos/dino-chrome.png" alt="Dinosaurio de Chrome" className="dino-salta w-11" />
             </div>
             <div className="max-w-[80%] px-4 py-3 rounded-2xl bg-amber-50 border border-amber-200 text-slate-800">
-              <strong className="block">SOFIA está sin conexión</strong>
+              <strong className="block">JAMELA está sin conexión</strong>
               <span className="text-sm">La IA del servidor no responde. Espera un momento y vuelve a intentarlo.</span>
               <span className="block mt-1 text-xs text-slate-500">Detalle: {m.texto}</span>
             </div>

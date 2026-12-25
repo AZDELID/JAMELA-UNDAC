@@ -1,6 +1,6 @@
 // Llamadas a la API FastAPI (nginx reenvía /api al contenedor "api")
 // En Vercel solo está la web: /api no existe y responde 404/405
-export const SIN_SERVIDOR = "Esta función usa la IA del servidor de SOFIA y no está disponible en la versión web.";
+export const SIN_SERVIDOR = "Esta función usa la IA del servidor de JAMELA y no está disponible en la versión web.";
 const sinServidor = (status: number) => status === 404 || status === 405;
 
 export async function api<T = any>(ruta: string, opciones: RequestInit = {}): Promise<T> {
